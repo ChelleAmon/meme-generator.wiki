@@ -1,19 +1,13 @@
 ## f1-captions
 
-1. users should be able to login
-1. users will be saved to db(signup)
-1. users will auth with token
-1. Only logged-in user can start game and become host
+1. create caption and save to db
+1. display captions
 
-users : { username, age, password}
+captions : {[captions]}
 
-## f2-quizzes
-  1. logged-user should be able to create quiz/ quizzes
-  1. quiz will be saved to database 
-  1. all quizzes will be accessible to authenticated users
+## f2-create meme
+  1. select a photo from local computer and choose caption 
+  2. preview the picture and caption and display meme
 
-quizzes : { name, [questions]}
 
-questions: { question, [{option, isCorrect}] }
 
-## f3-game
