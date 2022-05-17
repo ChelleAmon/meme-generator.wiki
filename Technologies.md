@@ -2,6 +2,7 @@
 
 - HTML
 - CSS
+- Bootstrap
 - Javascript (ES6)
 
 **Back End**
@@ -13,3 +14,7 @@
 **Communication**
 
 - REST API (for captions only)
+
+**Other Technologies**
+
+- Figma
