@@ -1,0 +1,1 @@
+[Bitwise Shift3](https://github.com/Shift3/standards-and-practices)
