@@ -8,7 +8,7 @@
 captions : {[captions]}
 caption: {topText: string, bottomText: string, _id: mongoose.ObjectID}
 
-## f2-Create meme
+## f2-Meme
   1. select a photo from the local computer a either create your own captions or randomize captions from the database
   2. A photo selected should have the following formats: jpeg, jpg, png, gif
   3. A selected photo and captions should automatically display on canvas
