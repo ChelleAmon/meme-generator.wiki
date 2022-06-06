@@ -1,4 +1,4 @@
-## f1-captions
+## f1-Captions
 
 1. Create a caption and save it to DB
 2. Read all captions from the database and display them on a table
@@ -6,6 +6,7 @@
 4. Delete a selected caption from the table by passing its _id as a URL parameter
 
 captions : {[captions]}
+caption: {topText: string, bottomText: string, _id: mongoose.ObjectID}
 
 ## f2-create meme
   1. select a photo from the local computer a either create your own captions or randomize captions from the database
