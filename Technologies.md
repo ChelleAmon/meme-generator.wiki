@@ -15,6 +15,10 @@
 
 - REST API (for captions only)
 
+**Deployment**
+
+- Heroku
+
 **Other Technologies**
 
 - Figma
